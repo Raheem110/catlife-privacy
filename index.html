@@ -1,17 +1,64 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Block Puzzle: Cat Adventure — legal</title>
+  <meta name="description" content="Discover mobile games and apps from AR infinity Studio.">
+  <title>AR infinity Studio | Mobile Games & Apps</title>
   <style>
-    body { font-family: Georgia, "Times New Roman", serif; line-height: 1.55; color: #1c2438; max-width: 42rem; margin: 0 auto; padding: 1.5rem 1.25rem 3rem; background: #fffaf3; }
-    a { color: #9a4d12; }
+    :root { color-scheme: dark; --bg:#101827; --panel:#182438; --text:#f4f7fb; --muted:#aab7c9; --accent:#6ee7c1; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:Arial,Helvetica,sans-serif; background:linear-gradient(145deg,#101827,#172b3e); color:var(--text); line-height:1.6; }
+    header { padding:64px 20px 48px; text-align:center; }
+    .tag { display:inline-block; padding:6px 13px; border:1px solid #456174; border-radius:999px; color:var(--accent); font-size:13px; letter-spacing:.08em; text-transform:uppercase; }
+    h1 { margin:18px 0 8px; font-size:clamp(34px,7vw,58px); line-height:1.1; }
+    header p { max-width:620px; margin:14px auto 0; color:var(--muted); font-size:18px; }
+    main { width:min(1000px,calc(100% - 36px)); margin:0 auto 64px; }
+    .section-title { margin:0 0 20px; font-size:26px; }
+    .apps { display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:18px; }
+    .card { background:rgba(24,36,56,.94); border:1px solid #30445c; border-radius:18px; padding:24px; min-height:210px; }
+    .icon { width:48px; height:48px; display:grid; place-items:center; border-radius:14px; background:#263d52; font-size:25px; margin-bottom:15px; }
+    h2 { font-size:20px; margin:0 0 8px; }
+    .card p { margin:0; color:var(--muted); font-size:15px; }
+    .about { margin-top:34px; padding:26px; border-radius:18px; background:rgba(24,36,56,.72); border:1px solid #30445c; }
+    .about p { margin:8px 0 0; color:var(--muted); }
+    footer { border-top:1px solid #30445c; text-align:center; padding:24px 16px; color:var(--muted); font-size:14px; }
+    a { color:var(--accent); }
   </style>
 </head>
 <body>
-  <h1>Block Puzzle: Cat Adventure</h1>
-  <p><a href="privacy.html">Privacy Policy</a></p>
-  <p><a href="terms.html">Terms of Service</a></p>
+  <header>
+    <span class="tag">Independent app developer</span>
+    <h1>AR infinity Studio</h1>
+    <p>We create enjoyable mobile games and useful apps, with a focus on simple experiences, thoughtful design and fun gameplay.</p>
+  </header>
+
+  <main>
+    <h2 class="section-title">Our apps & games</h2>
+    <section class="apps" aria-label="Apps and games">
+      <article class="card">
+        <div class="icon" aria-hidden="true">🫧</div>
+        <h2>Bubble Shooter Infinity</h2>
+        <p>A colourful bubble-shooting adventure. Aim, match bubbles and enjoy satisfying puzzle action.</p>
+      </article>
+      <article class="card">
+        <div class="icon" aria-hidden="true">🖼️</div>
+        <h2>Background Remover</h2>
+        <p>A photo-editing app designed to help remove image backgrounds and create clean cutouts.</p>
+      </article>
+      <article class="card">
+        <div class="icon" aria-hidden="true">🐱</div>
+        <h2>Block Puzzle: Cat Adventure</h2>
+        <p>A cat-themed block puzzle game with relaxing, satisfying gameplay.</p>
+      </article>
+    </section>
+
+    <section class="about">
+      <h2>About the studio</h2>
+      <p>AR infinity Studio is an independent developer creating mobile games and apps for players and users around the world. We aim to make our products easy to enjoy and simple to use.</p>
+    </section>
+  </main>
+
+  <footer>© <span id="year">2026</span> AR infinity Studio. All rights reserved.</footer>
 </body>
 </html>
